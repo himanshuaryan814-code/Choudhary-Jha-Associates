@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative layout — two approaches to a three-bedroom flat</title>
+<desc id="desc">Plan A places the three bedroom entrances along a passage. In Plan B two bedrooms open near the living area and one sits beside the entrance. These are simplified diagrams without dimensions.</desc>
+<rect width="760" height="400" fill="#eee9de"/>
+<g fill="#102a2b" font-family="Georgia,serif" font-size="25"><text x="40" y="49">A · A separate passage</text><text x="400" y="49">B · A central living room</text></g>
+<g stroke="#47625c" stroke-width="3" stroke-linecap="square" fill="#fffefa">
+<rect x="40" y="75" width="305" height="224"/><rect x="401" y="75" width="305" height="224"/>
+</g>
+<g stroke="#47625c" stroke-width="3" fill="none">
+<path d="M40 168h60m25 0h71m23 0h77m24 0h25M137 75v93m104-93v93M91 196h110m24 0h120M255 196v103"/>
+<path d="M401 176h48m26 0h61M507 75v101M598 75v101h50m25 0h33M401 211h61m26 0h19v88M613 216h40m26 0h27M613 216v83"/>
+</g>
+<g fill="#3c514d" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">
+<text x="89" y="124">Bedroom 1</text><text x="188" y="124">Bedroom 2</text><text x="291" y="124">Bedroom 3</text>
+<text x="195" y="189">Passage</text><text x="149" y="253">Living + dining</text><text x="300" y="253">Kitchen</text>
+<text x="454" y="122">Bedroom 1</text><text x="652" y="122">Bedroom 2</text><text x="454" y="257">Bedroom 3</text><text x="658" y="256">Kitchen</text><text x="553" y="201">Living + dining</text>
+</g>
+<g stroke="#ad965f" stroke-width="4"><path d="M55 300h33m438 0h34"/></g>
+<g fill="#526361" font-family="Arial,sans-serif" font-size="13"><text x="40" y="325">Entry ↑</text><text x="519" y="325">Entry ↑</text><text x="40" y="368">Illustrative layout · Schematic only · Service spaces omitted for clarity</text></g>
+</svg>

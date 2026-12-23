@@ -1,0 +1,367 @@
+[
+  {
+    "id": "CJ-01",
+    "slug": "courtyard-three",
+    "title": "Courtyard Three",
+    "location": "Wave City",
+    "type": "Flat",
+    "bhk": 3,
+    "area": 1080,
+    "price": 12400000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "Ready to move",
+    "availability": "available",
+    "body": "A three-bedroom apartment with a living room that opens to a shaded balcony. The third bedroom sits away from the main seating area and could double as a study. On your visit, check the afternoon light in that room and walk the route from the parking bay to the lift.",
+    "questions": [
+      "Does your desk fit with the study door open?",
+      "How far is the assigned parking bay from the lift?"
+    ],
+    "gallery": [
+      "/media/cj-01-1.webp",
+      "/media/cj-01-2.webp",
+      "/media/cj-01-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": true,
+    "cover": "/media/cj-01-1.webp"
+  },
+  {
+    "id": "CJ-02",
+    "slug": "the-linden-balcony",
+    "title": "The Linden Balcony",
+    "location": "Aditya World City",
+    "type": "Flat",
+    "bhk": 3,
+    "area": 1200,
+    "price": 12800000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "New launch",
+    "availability": "available",
+    "body": "The larger of our two three-bedroom examples allows more room around a dining table. Its proposed handover changes the budget calculation for a household paying rent while waiting. Compare the written schedule with your move-in deadline.",
+    "questions": [
+      "Which handover milestones are in writing?",
+      "Where can a six-seat dining table go?"
+    ],
+    "gallery": [
+      "/media/cj-02-1.webp",
+      "/media/cj-02-2.webp",
+      "/media/cj-02-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-02-1.webp",
+    "date": "December 2029"
+  },
+  {
+    "id": "CJ-03",
+    "slug": "morning-verandah",
+    "title": "Morning Verandah",
+    "location": "Wave City",
+    "type": "Flat",
+    "bhk": 2,
+    "area": 810,
+    "price": 8400000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "Ready to move",
+    "availability": "available",
+    "body": "A compact two-bedroom option with a verandah off the living space. Bring the depth of your sofa and check the route between the front door, seating and kitchen before deciding whether the smaller footprint works.",
+    "questions": [
+      "Can a sofa turn at the entrance?",
+      "What is audible with balcony doors shut?"
+    ],
+    "gallery": [
+      "/media/cj-03-1.webp",
+      "/media/cj-03-2.webp",
+      "/media/cj-03-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-03-1.webp"
+  },
+  {
+    "id": "CJ-04",
+    "slug": "palm-row-villa",
+    "title": "Palm Row Villa",
+    "location": "Wave City",
+    "type": "Villa",
+    "bhk": 4,
+    "area": 2350,
+    "price": 32000000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "Ready to move",
+    "availability": "available",
+    "body": "A four-bedroom villa for a household balancing shared spaces with quiet rooms. Walk the stairs as part of the viewing and decide which daily activities need to stay on the entrance level.",
+    "questions": [
+      "Which rooms can be used without stairs?",
+      "Who maintains the external walls?"
+    ],
+    "gallery": [
+      "/media/cj-04-1.webp",
+      "/media/cj-04-2.webp",
+      "/media/cj-04-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": true,
+    "cover": "/media/cj-04-1.webp"
+  },
+  {
+    "id": "CJ-05",
+    "slug": "the-corner-parcel",
+    "title": "The Corner Parcel",
+    "location": "Wave City",
+    "type": "Residential plot",
+    "bhk": 0,
+    "area": 150,
+    "price": 16500000,
+    "intent": "buy",
+    "basis": "sq yd land",
+    "possession": "Resale",
+    "availability": "available",
+    "body": "This corner plot example puts boundary measurement at the centre of the visit. Walk both street edges and distinguish the measured land from the area you could eventually build on.",
+    "questions": [
+      "Which edge is the legal frontage?",
+      "Where is the signed boundary plan?"
+    ],
+    "gallery": [
+      "/media/cj-05-1.webp",
+      "/media/cj-05-2.webp",
+      "/media/cj-05-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": true,
+    "cover": "/media/cj-05-1.webp"
+  },
+  {
+    "id": "CJ-06",
+    "slug": "the-east-parcel",
+    "title": "The East Parcel",
+    "location": "Wave City",
+    "type": "Residential plot",
+    "bhk": 0,
+    "area": 200,
+    "price": 21000000,
+    "intent": "buy",
+    "basis": "sq yd land",
+    "possession": "Resale",
+    "availability": "available",
+    "body": "A larger residential land example with room to explore a phased build. Compare site levels with the approach road and ask how materials would reach the plot during construction.",
+    "questions": [
+      "Which services reach the plot boundary?",
+      "How will construction vehicles gain access?"
+    ],
+    "gallery": [
+      "/media/cj-06-1.webp",
+      "/media/cj-06-2.webp",
+      "/media/cj-06-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-06-1.webp"
+  },
+  {
+    "id": "CJ-07",
+    "slug": "ashoka-floors",
+    "title": "Ashoka Floors",
+    "location": "Indirapuram",
+    "type": "Builder floor",
+    "bhk": 3,
+    "area": 1125,
+    "price": 11800000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "Ready to move",
+    "availability": "available",
+    "body": "A three-bedroom builder floor where the shared staircase matters as much as the room layout. Ask how roof access, common repairs and parking are allocated between households.",
+    "questions": [
+      "Who holds keys to the terrace?",
+      "How are shared repairs approved?"
+    ],
+    "gallery": [
+      "/media/cj-07-1.webp",
+      "/media/cj-07-2.webp",
+      "/media/cj-07-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-07-1.webp"
+  },
+  {
+    "id": "CJ-08",
+    "slug": "terrace-nine",
+    "title": "Terrace Nine",
+    "location": "Greater Noida West",
+    "type": "Flat",
+    "bhk": 3,
+    "area": 1285,
+    "price": 15200000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "New launch",
+    "availability": "available",
+    "body": "An illustrative three-bedroom launch with a later possession target. Check the dated plan against the unit offered and keep optional fit-out costs separate from the quoted apartment price.",
+    "questions": [
+      "Which drawing revision covers this unit?",
+      "What remains to be fitted after handover?"
+    ],
+    "gallery": [
+      "/media/cj-08-1.webp",
+      "/media/cj-08-2.webp",
+      "/media/cj-08-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-08-1.webp",
+    "date": "June 2030"
+  },
+  {
+    "id": "CJ-09",
+    "slug": "the-market-front",
+    "title": "The Market Front",
+    "location": "Aditya World City",
+    "type": "Retail shop",
+    "bhk": 0,
+    "area": 415,
+    "price": 7800000,
+    "intent": "buy",
+    "basis": "sq ft carpet",
+    "possession": "Ready to move",
+    "availability": "available",
+    "body": "A compact shop layout for comparing customer access with usable display space. Walk the approach on foot, check delivery access and measure the clear opening before planning shelving.",
+    "questions": [
+      "Can deliveries arrive during opening hours?",
+      "What signage needs permission?"
+    ],
+    "gallery": [
+      "/media/cj-09-1.webp",
+      "/media/cj-09-2.webp",
+      "/media/cj-09-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-09-1.webp"
+  },
+  {
+    "id": "CJ-10",
+    "slug": "southlight-studio",
+    "title": "Southlight Studio",
+    "location": "Indirapuram",
+    "type": "Office",
+    "bhk": 0,
+    "area": 820,
+    "price": 42000,
+    "intent": "rent",
+    "basis": "sq ft carpet",
+    "possession": "Lease",
+    "availability": "available",
+    "body": "A fitted office example for a small working team. Count usable work positions, check where visitors wait and ask who services the installed equipment before comparing monthly terms.",
+    "questions": [
+      "Which fittings stay for the lease?",
+      "What are the access hours?"
+    ],
+    "gallery": [
+      "/media/cj-10-1.webp",
+      "/media/cj-10-2.webp",
+      "/media/cj-10-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-10-1.webp",
+    "furnishing": "Fitted"
+  },
+  {
+    "id": "CJ-11",
+    "slug": "the-garden-window",
+    "title": "The Garden Window",
+    "location": "Aditya World City",
+    "type": "Flat",
+    "bhk": 2,
+    "area": 845,
+    "price": 24000,
+    "intent": "rent",
+    "basis": "sq ft carpet",
+    "possession": "Rent",
+    "availability": "available",
+    "body": "A two-bedroom rental with a semi-furnished handover. Record each fixture, test water pressure and agree in writing which repairs the tenant should report to the owner.",
+    "questions": [
+      "Which appliances appear on the signed inventory?",
+      "How will the deposit be returned?"
+    ],
+    "gallery": [
+      "/media/cj-11-1.webp",
+      "/media/cj-11-2.webp",
+      "/media/cj-11-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-11-1.webp",
+    "furnishing": "Semi-furnished"
+  },
+  {
+    "id": "CJ-12",
+    "slug": "east-yard",
+    "title": "East Yard",
+    "location": "NH-24, Ghaziabad",
+    "type": "Warehouse",
+    "bhk": 0,
+    "area": 4000,
+    "price": 88000,
+    "intent": "rent",
+    "basis": "sq ft built-up",
+    "possession": "Lease",
+    "availability": "available",
+    "body": "A warehouse example quoted on built-up area. Walk a delivery route from gate to unloading point and measure the clear operating space after columns and service areas are accounted for.",
+    "questions": [
+      "What vehicle can turn within the gate?",
+      "What power allocation is documented?"
+    ],
+    "gallery": [
+      "/media/cj-12-1.webp",
+      "/media/cj-12-2.webp",
+      "/media/cj-12-3.webp"
+    ],
+    "demo": true,
+    "status": "published",
+    "updatedAt": "2026-12-22",
+    "checked": "2026-12-22",
+    "featured": false,
+    "cover": "/media/cj-12-1.webp",
+    "furnishing": "Vacant"
+  }
+]

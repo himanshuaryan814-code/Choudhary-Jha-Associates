@@ -1,0 +1,797 @@
+{
+  "localities/wave-city": {
+    "title": "Wave City",
+    "intro": "Start at Wave Galleria and compare two different ways of living along the NH-24 corridor: a flat with shared services or a plot with a building project ahead.",
+    "sections": [
+      {
+        "heading": "Plan a two-stop visit",
+        "text": "Choose one apartment and one residential parcel in advance. Ask the host to send the sector, correct gate and a meeting point separately for each. Meeting at the Wave City office gives everyone a shared starting point before travelling to private locations.",
+        "items": []
+      },
+      {
+        "heading": "Inside the tower",
+        "text": "Walk from the resident parking bay to the lift and then to the actual flat. See whether an older relative could manage the steps. At the balcony, write down the time and what you hear with the door open.",
+        "items": []
+      },
+      {
+        "heading": "Along the plot frontage",
+        "text": "Ask the owner to identify each corner against the plan. Record the dimensions and the unit used, and ask where service connections would enter. Mark which boundaries, permissions and costs still need independent confirmation.",
+        "items": [
+          "Note the sector and entrance used on the approach.",
+          "Compare carpet area within flats and land area within plots.",
+          "Return at the hour you normally travel before judging the route."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse Wave City properties",
+        "href": "/properties?locality=Wave%20City"
+      },
+      {
+        "label": "Read the three-home itinerary",
+        "href": "/blog/a-saturday-in-wave-city"
+      },
+      {
+        "label": "Convert plot area",
+        "href": "/area-converter"
+      }
+    ],
+    "faqs": []
+  },
+  "localities/aditya-world-city": {
+    "title": "Aditya World City",
+    "intro": "Take an ordinary errand with you when comparing apartments. The route between a tower lobby, the resident gate and City Commercial can tell you more about daily convenience than a balcony photograph.",
+    "sections": [
+      {
+        "heading": "Walk your shopping route",
+        "text": "Choose a shop you would actually use. Start at the building entrance and trace the route on foot. Check kerbs, crossings and entry permissions on the return, especially if someone uses a buggy or carries groceries.",
+        "items": []
+      },
+      {
+        "heading": "Choose the room that matters",
+        "text": "Ask for a measured plan of the exact unit. Check where a study table fits and whether the balcony door still opens fully. In a rental, list the appliances you can see and ask which will remain.",
+        "items": []
+      },
+      {
+        "heading": "Meet the person responsible for maintenance",
+        "text": "Request a recent itemised bill with personal details covered. Ask what is collected monthly, what is metered and how a resident reports a fault after hours.",
+        "items": [
+          "Confirm the tenant gate and moving-lift booking procedure.",
+          "Record included fittings and any repairs in a handover sheet.",
+          "Revisit the approach on a weekday if it matters to your commute."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Find Aditya World City properties",
+        "href": "/properties?locality=Aditya%20World%20City"
+      },
+      {
+        "label": "Read the tenant handover guide",
+        "href": "/blog/renting-in-aditya-world-city"
+      }
+    ],
+    "faqs": []
+  },
+  "localities/indirapuram": {
+    "title": "Indirapuram",
+    "intro": "For an Indirapuram resale or rental shortlist, ask for the khand, block and resident entrance. A locality-wide search can place two homes together on a list while their approaches work quite differently.",
+    "sections": [
+      {
+        "heading": "Compare a floor with a society flat",
+        "text": "At a builder floor, identify the staircase, parking allocation and who shares maintenance. At a society flat, walk through the gate, lift lobby and parking level. Ask who manages common repairs in each building and how costs are shared.",
+        "items": []
+      },
+      {
+        "heading": "Try the evening approach",
+        "text": "Agree a visit near the time you usually come home. Note the final turn, whether a cab can wait and how a second vehicle would enter. Make a separate note of what you saw and what the owner described for other times.",
+        "items": []
+      },
+      {
+        "heading": "Check the proposed handover",
+        "text": "For resale, ask who occupies the property and when you can inspect it empty. For rent, compare the monthly figure alongside maintenance, deposit and repair responsibilities.",
+        "items": [
+          "See the assigned parking space in person.",
+          "Ask permission to test windows in the bedroom nearest the street.",
+          "Record the khand, block and meeting gate in your private visit note."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse Indirapuram properties",
+        "href": "/properties?locality=Indirapuram"
+      },
+      {
+        "label": "Plan a rental viewing",
+        "href": "/rent"
+      }
+    ],
+    "faqs": []
+  },
+  "localities/greater-noida-west": {
+    "title": "Greater Noida West",
+    "intro": "Greater Noida West also appears as Noida Extension in property searches. Use the society, tower and phase together when comparing a completed apartment with a proposed handover.",
+    "sections": [
+      {
+        "heading": "Follow the actual entrance",
+        "text": "Two phases marketed under a similar name can use different entrances. Ask for the gate residents use today and drive from that gate towards the first point on your usual commute. Note the day and time of the trip.",
+        "items": []
+      },
+      {
+        "heading": "Read the handover evidence",
+        "text": "Ask whether you can enter the actual flat or a sample home. On a proposed property, record the delivery date quoted, its source and the date on the document. List any services or access roads that you saw only on a drawing.",
+        "items": []
+      },
+      {
+        "heading": "Keep a society comparison",
+        "text": "Compare how each tower handles visitor entry, parking, backup power and maintenance collection. An answer about a neighbouring phase may not apply to your unit.",
+        "items": [
+          "Write the exact phase and tower at the top of the cost sheet.",
+          "Time your own route on a normal working day.",
+          "Review the floor plan beside your furniture measurements."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Explore Greater Noida West",
+        "href": "/properties?locality=Greater%20Noida%20West"
+      },
+      {
+        "label": "Read two floor plans",
+        "href": "/blog/read-two-3-bhk-floor-plans"
+      },
+      {
+        "label": "Build a cost sheet",
+        "href": "/cost-planner"
+      }
+    ],
+    "faqs": []
+  },
+  "buy": {
+    "title": "Buy a property",
+    "intro": "Make a shortlist around three things you can put in writing: total budget, usual commute and the date you need the keys.",
+    "sections": [
+      {
+        "heading": "Start with the cash limit",
+        "text": "Separate the quoted price from parking, fees and other charges. Record the portion you expect to borrow and request a dated, itemised quotation before comparing totals.",
+        "items": []
+      },
+      {
+        "heading": "Give the visit a purpose",
+        "text": "Choose two homes that meet your spending limit. Ask the same questions about carpet area, possession and the route from the gate. Use the comparison to decide which merits a return visit.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare properties",
+        "href": "/compare"
+      },
+      {
+        "label": "Plan the purchase cost",
+        "href": "/cost-planner"
+      }
+    ],
+    "faqs": []
+  },
+  "rent": {
+    "title": "Rent a place",
+    "intro": "Compare rent per month, the refundable deposit and the date the home can be handed over. Share a move-in week and the furnishings you need before you arrange a visit.",
+    "sections": [
+      {
+        "heading": "What the monthly figure includes",
+        "text": "Ask separately about maintenance, parking, backup power and other recurring payments. Put the deposit and any one-time moving charges on a different line.",
+        "items": []
+      },
+      {
+        "heading": "Before taking the keys",
+        "text": "Agree the inventory, meter readings and key count with the owner. Ask who will handle repairs and how to contact them outside office hours.",
+        "items": [
+          "See which appliances will stay.",
+          "Ask for the written move-in date.",
+          "Check resident access and moving-lift rules."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the handover checklist",
+        "href": "/blog/renting-in-aditya-world-city"
+      },
+      {
+        "label": "Offer a property for rent",
+        "href": "/sell-or-rent-out"
+      }
+    ],
+    "faqs": []
+  },
+  "sell-or-rent-out": {
+    "title": "Offer your property privately",
+    "intro": "Share the essential details with an advisor. A private submission gives the team a starting point for a conversation about the property and viewing arrangements.",
+    "sections": [
+      {
+        "heading": "Prepare a short brief",
+        "text": "Include the locality, property type, area with its basis, asking amount and earliest viewing date. For a rental, add the expected monthly rent and describe what will remain in the property.",
+        "items": []
+      },
+      {
+        "heading": "Choose the photos to share",
+        "text": "Start with an uncluttered entrance, living space and an exterior or approach. Remove identity documents, keys, precise door numbers and information belonging to occupants.",
+        "items": []
+      },
+      {
+        "heading": "Agree the next step",
+        "text": "An advisor reviews the brief before discussing pricing, access and permission to publish. Agree who can show the property and which details may appear in public.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the owner’s guide",
+        "href": "/sellers-guide"
+      },
+      {
+        "label": "Prepare photographs",
+        "href": "/blog/prepare-your-ghaziabad-property-for-photographs"
+      }
+    ],
+    "faqs": []
+  },
+  "new-launches": {
+    "title": "New launches",
+    "intro": "Compare the proposed unit, area basis and documented possession timetable. Keep a list of what you have seen in person and what appears only in the drawings.",
+    "sections": [
+      {
+        "heading": "Ask about the particular phase",
+        "text": "Request the unit mix, dated plan, proposed handover and a written payment schedule. Ask your independent adviser to check the project and phase details against the relevant records.",
+        "items": []
+      },
+      {
+        "heading": "Before you compare prices",
+        "text": "Ask whether the quote is for the floor and configuration you want. Record any additional parking, floor or fit-out charge and the date on which the quotation was issued.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Estimate your EMI",
+        "href": "/emi-calculator"
+      },
+      {
+        "label": "Compare the full cost",
+        "href": "/cost-planner"
+      }
+    ],
+    "faqs": []
+  },
+  "ready-to-move": {
+    "title": "Ready to move",
+    "intro": "Arrange to see the actual property, then ask what still has to happen before the keys can change hands.",
+    "sections": [
+      {
+        "heading": "Inspect the condition",
+        "text": "Open windows with permission, look at areas around plumbing and ask which fittings are included. Take room measurements and check the lift route from the parking bay.",
+        "items": []
+      },
+      {
+        "heading": "Make a handover list",
+        "text": "Record outstanding repairs, who will organise each one and the proposed completion date. Ask to review the current occupancy and documentation with an independent professional.",
+        "items": [
+          "See the property you would receive.",
+          "Confirm parking and keys.",
+          "Agree a date for a final inspection."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Use the first-visit checklist",
+        "href": "/buyers-guide"
+      },
+      {
+        "label": "Request a visit",
+        "href": "/book-a-visit"
+      }
+    ],
+    "faqs": []
+  },
+  "plots": {
+    "title": "Residential plots",
+    "intro": "Record land area in square yards and square metres, then check the frontage and depth. The same area can produce very different building options.",
+    "sections": [
+      {
+        "heading": "At the site",
+        "text": "Walk the approach with the owner and ask them to identify the parcel on the current plan. Check how you would reach the entrance, which side fronts the road and where services would connect.",
+        "items": []
+      },
+      {
+        "heading": "Before commissioning a design",
+        "text": "Ask a qualified professional to assess the recorded boundaries, applicable permissions and the design you want. Keep construction estimates and land price separate.",
+        "items": [
+          "Confirm the land unit used in the quote.",
+          "Measure frontage and depth independently.",
+          "Record facing with the reference edge clearly identified."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Convert plot measurements",
+        "href": "/area-converter"
+      },
+      {
+        "label": "Compare flats and plots",
+        "href": "/blog/flat-or-plot-in-ghaziabad"
+      }
+    ],
+    "faqs": []
+  },
+  "commercial": {
+    "title": "Shops & offices",
+    "intro": "For a shop, trace the route of a customer. For an office, trace the arrival of a colleague, a delivery and a visitor. A monthly lease and a purchase price need separate cost sheets.",
+    "sections": [
+      {
+        "heading": "At the frontage",
+        "text": "Ask to see the building entrance, permitted signage points and delivery access. Note the time of the visit before drawing conclusions about pedestrian activity.",
+        "items": []
+      },
+      {
+        "heading": "Check the fit-out",
+        "text": "Record the usable area and which fixtures, partitions or services stay. Ask for access hours, maintenance charges and permission for your intended use in writing.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Discuss a commercial requirement",
+        "href": "/contact"
+      },
+      {
+        "label": "Compare acquisition costs",
+        "href": "/cost-planner"
+      }
+    ],
+    "faqs": []
+  },
+  "industrial": {
+    "title": "Industrial premises",
+    "intro": "Begin with the goods you need to move. Vehicle size, loading arrangements, floor requirements and the work to be done indoors can narrow the search before a visit.",
+    "sections": [
+      {
+        "heading": "Walk the load path",
+        "text": "Follow a representative delivery from approach road to loading point and storage bay. Record doorway and turning dimensions. Ask the owner for documented load and clearance limits relevant to your operations.",
+        "items": []
+      },
+      {
+        "heading": "Prepare a space brief",
+        "text": "List operating hours, incoming power needs, water requirements and any office or staff area. Confirm which permissions and inspections your activity requires with the appropriate professionals.",
+        "items": [
+          "State the vehicle type and delivery frequency.",
+          "Specify required power and clear height.",
+          "Agree responsibility for fit-out and connections."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Send a premises brief",
+        "href": "/contact"
+      },
+      {
+        "label": "Browse commercial space",
+        "href": "/commercial"
+      }
+    ],
+    "faqs": []
+  },
+  "localities": {
+    "title": "Explore the neighbourhoods",
+    "intro": "Start with the places you travel to every week. Use each guide to plan a route, decide what to check at the gate and build a shortlist for a second visit.",
+    "sections": [
+      {
+        "heading": "Choose a starting point",
+        "text": "Compare flats and plots around Wave City or apartment layouts and everyday errands in Aditya World City. For Indirapuram and Greater Noida West, check the particular block or phase against the route you use.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Wave City",
+        "href": "/localities/wave-city"
+      },
+      {
+        "label": "Aditya World City",
+        "href": "/localities/aditya-world-city"
+      },
+      {
+        "label": "Indirapuram",
+        "href": "/localities/indirapuram"
+      },
+      {
+        "label": "Greater Noida West",
+        "href": "/localities/greater-noida-west"
+      }
+    ],
+    "faqs": []
+  },
+  "about": {
+    "title": "About the agency",
+    "intro": "Choudhary & Jha Associates helps people buy, sell and rent property in Ghaziabad and across Delhi NCR. From a flat in Aditya World City to a residential plot in Wave City, the right choice depends on what you need the property to do.",
+    "sections": [
+      {
+        "heading": "A shortlist you can use",
+        "text": "Tell us your budget, daily commute and preferred move-in date. We’ll help you decide which places are worth a visit.",
+        "items": []
+      },
+      {
+        "heading": "What we work on",
+        "text": "Our work covers purchases, resale, rentals and leases. Alongside flats, builder floors, houses, villas and plots, we help clients discuss requirements for shops, offices and industrial premises.",
+        "items": []
+      },
+      {
+        "heading": "Where to begin",
+        "text": "Wave City and Aditya World City are the home market. We also consider the NH-24 corridor, Indirapuram, Noida, Greater Noida West, Greater Noida and selected Delhi NCR locations.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Meet the team",
+        "href": "/team"
+      },
+      {
+        "label": "Find the offices",
+        "href": "/contact"
+      }
+    ],
+    "faqs": []
+  },
+  "team": {
+    "title": "Meet the team",
+    "intro": "Speak with the office about the decision in front of you, whether that is comparing layouts, arranging a viewing or preparing an owner’s brief.",
+    "sections": [
+      {
+        "heading": "Buyer and tenant advice",
+        "text": "Share the area, monthly or purchase budget and the move-in window. Ask the advisor to identify the two properties worth comparing before an appointment.",
+        "items": []
+      },
+      {
+        "heading": "Owner coordination",
+        "text": "Discuss which photos can be used, who can open the property and when visits are convenient. Keep private contact information within the enquiry.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Contact the office",
+        "href": "/contact"
+      },
+      {
+        "label": "See how we work",
+        "href": "/how-we-work"
+      }
+    ],
+    "faqs": []
+  },
+  "how-we-work": {
+    "title": "From first call to site visit",
+    "intro": "Tell us what the property needs to do for you. A written shortlist keeps the conversation specific from the first phone call to the next viewing.",
+    "sections": [
+      {
+        "heading": "For buyers",
+        "text": "Share the full budget, timing and usual commute. Compare two suitable properties, inspect the actual home or site and review the dated cost sheet before discussing the next step.",
+        "items": []
+      },
+      {
+        "heading": "For tenants",
+        "text": "State the monthly limit, deposit range and furnishing needs. Ask for a visit, agree what stays and record the inventory, keys and meter readings at handover.",
+        "items": []
+      },
+      {
+        "heading": "For sellers",
+        "text": "Provide the property brief privately. Review the proposed description and photos, agree access for viewings and discuss written feedback with an advisor.",
+        "items": []
+      },
+      {
+        "heading": "For landlords",
+        "text": "Specify monthly rent, available date, fixtures and preferred viewing windows. Agree entry permissions with any current occupant and prepare a handover record.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Arrange a viewing",
+        "href": "/book-a-visit"
+      },
+      {
+        "label": "Offer a property",
+        "href": "/sell-or-rent-out"
+      }
+    ],
+    "faqs": []
+  },
+  "buyers-guide": {
+    "title": "Your first-visit checklist",
+    "intro": "Choose a real decision to make at the end of the visit. A short written record will help you compare homes after the details start to blur.",
+    "sections": [
+      {
+        "heading": "Before you go",
+        "text": "Put these beside the listing reference in your phone.",
+        "items": [
+          "Confirm the property, visiting gate and host.",
+          "Write down the budget ceiling and intended move-in month.",
+          "Measure your largest piece of furniture.",
+          "Ask whether you will see the exact home or a sample unit."
+        ]
+      },
+      {
+        "heading": "Inside and outside",
+        "text": "Follow the same route at each appointment and write down the time.",
+        "items": [
+          "Walk from parking to lift and front door.",
+          "Check room dimensions, door swings, windows and plugs.",
+          "Listen with the bedroom window open and closed.",
+          "See the actual parking space and note any steps."
+        ]
+      },
+      {
+        "heading": "After the viewing",
+        "text": "Keep the documents and the contact details private.",
+        "items": [
+          "Request a dated itemised cost sheet.",
+          "Identify inclusions, unknown charges and pending repairs.",
+          "Confirm who can answer outstanding document questions.",
+          "Choose one question for a second visit."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the Saturday itinerary",
+        "href": "/blog/a-saturday-in-wave-city"
+      },
+      {
+        "label": "Book a visit",
+        "href": "/book-a-visit"
+      }
+    ],
+    "faqs": []
+  },
+  "sellers-guide": {
+    "title": "Prepare your property brief",
+    "intro": "A buyer can decide whether to visit much sooner when the owner can describe the usable space, condition and timing in a few accurate sentences.",
+    "sections": [
+      {
+        "heading": "Describe the property",
+        "text": "Record the locality, property type and intended sale price or monthly rent. Add the measured area, its unit and whether it is carpet, built-up or land. Include the move-in month and what is currently occupied.",
+        "items": []
+      },
+      {
+        "heading": "Prepare the photographs",
+        "text": "Check permission with anyone living there. Choose a sequence that follows a visitor through the space and gives a fair impression of condition.",
+        "items": [
+          "Start with the entrance or main room.",
+          "Include kitchen, bedrooms, bathrooms and balcony where relevant.",
+          "Remove personal papers, faces, keys and door numbers."
+        ]
+      },
+      {
+        "heading": "Set the terms of a viewing",
+        "text": "Agree who handles keys, which time windows work and how much notice current occupants need. Record included fittings, any outstanding repair and which documents an independent adviser may inspect privately.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Offer your property privately",
+        "href": "/sell-or-rent-out"
+      },
+      {
+        "label": "Read the photography guide",
+        "href": "/blog/prepare-your-ghaziabad-property-for-photographs"
+      }
+    ],
+    "faqs": []
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Find practical answers for your first shortlist, an office visit or a private owner enquiry.",
+    "sections": [],
+    "links": [
+      {
+        "label": "Talk to an advisor",
+        "href": "/contact"
+      }
+    ],
+    "faqs": [
+      {
+        "topic": "Viewing",
+        "slug": "what-to-bring",
+        "question": "What should I bring to a first viewing?",
+        "answer": "Bring the property reference, your preferred move-in date and measurements of one or two large pieces of furniture. A tape measure and the first-visit checklist help you record the same things at each home."
+      },
+      {
+        "topic": "Comparison",
+        "slug": "compare-area",
+        "question": "How do I compare the area of two homes?",
+        "answer": "Compare the same area basis in the same units. For example, compare carpet with carpet and plot land with plot land. Ask for a dated plan where the basis is unclear."
+      },
+      {
+        "topic": "Viewing",
+        "slug": "visit-confirmation",
+        "question": "Does a visit request confirm an appointment?",
+        "answer": "The agency confirms the time and access separately. Wait for that confirmation before travelling to a private property."
+      },
+      {
+        "topic": "Owners",
+        "slug": "private-owner-photos",
+        "question": "Will my owner photos appear online immediately?",
+        "answer": "Owner submissions are private while the agency reviews them. Discuss which photographs and property details may be published with the advisor."
+      },
+      {
+        "topic": "Costs",
+        "slug": "additional-charges",
+        "question": "Which costs belong on my purchase worksheet?",
+        "answer": "Record the agreed price and each quoted one-off charge. Keep down payment within your contribution to the price and show recurring maintenance on a separate line. Leave unconfirmed charges blank."
+      },
+      {
+        "topic": "Renting",
+        "slug": "deposit-and-rent",
+        "question": "How should I compare rent and deposit?",
+        "answer": "Compare the monthly rent and recurring charges first. Record the deposit amount, holder and written return terms separately, alongside any one-time move-in charges."
+      },
+      {
+        "topic": "Tools",
+        "slug": "emi-estimate",
+        "question": "What does the EMI estimate include?",
+        "answer": "The calculator models principal and interest at the rate and tenure you enter. Lender charges, insurance and changes to the rate need separate consideration. Request a lender’s written terms for a borrowing decision."
+      },
+      {
+        "topic": "Plots",
+        "slug": "square-yard-gaj",
+        "question": "Can I enter gaj in the area converter?",
+        "answer": "Use the square yards option after confirming that the seller means square yards of land. The converter supports square feet, square yards, square metres and acres."
+      },
+      {
+        "topic": "Viewing",
+        "slug": "which-office",
+        "question": "Which office should I use for directions?",
+        "answer": "Use the Wave City directions link for the Wave Galleria office. If meeting in Aditya World City, confirm the meeting point with the office by phone."
+      },
+      {
+        "topic": "Privacy",
+        "slug": "saved-homes",
+        "question": "Where is my shortlist stored?",
+        "answer": "Saved IDs stay in the browser on this device. A shortlist link shares the selected public property references. Clearing browser storage removes the saved list."
+      },
+      {
+        "topic": "Renting",
+        "slug": "furnishing",
+        "question": "What should a rental inventory contain?",
+        "answer": "List each room, the fittings and appliances that stay, their observed condition, the opening meter readings and the keys or access cards handed over. Give the owner and tenant a copy."
+      },
+      {
+        "topic": "Selling",
+        "slug": "owner-viewings",
+        "question": "How can an occupied property be shown?",
+        "answer": "Agree suitable time windows, required notice and access arrangements with the occupants before a viewing is offered. Keep their names and contact details out of public listing copy."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "intro": "This policy describes the information used when you browse listings, share a shortlist, request contact or offer a property to the agency.",
+    "sections": [
+      {
+        "heading": "Browsing and shortlists",
+        "text": "Saved property references and checklist choices use storage in your browser. They stay on this device until you remove them or clear site data. A shared comparison or shortlist link contains the public property references that you choose.",
+        "items": []
+      },
+      {
+        "heading": "When you contact the office",
+        "text": "A live enquiry includes the contact details you enter, your request, the source page and your consent time. A visit request can also include a property reference, preferred date and time window. The agency uses this information to respond and coordinate the request. A preview form tells you when no request has been sent.",
+        "items": []
+      },
+      {
+        "heading": "Owner information and access",
+        "text": "Owner briefs and any accepted photographs are handled privately for review. Avoid uploading identity documents, bank details or images of anyone who has not agreed. Staff access is restricted by role. The agency’s hosting, database and storage providers process live submissions for the service.",
+        "items": []
+      },
+      {
+        "heading": "External services",
+        "text": "Opening directions, an original review, WhatsApp or an external video takes you to another provider. Loading a map or playing an embedded video may send your IP address and device information to that provider. Its privacy terms apply to that interaction.",
+        "items": []
+      },
+      {
+        "heading": "Contact about your information",
+        "text": "Use the agency contact page to ask about information you submitted, correct a contact detail or request deletion where applicable. Include the approximate date and type of enquiry so the team can find it. Avoid repeating sensitive information in your message.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Contact the agency",
+        "href": "/contact"
+      }
+    ],
+    "faqs": []
+  },
+  "terms": {
+    "title": "Terms of use",
+    "intro": "Use this website to compare public information, prepare a shortlist and contact the agency about property-related services.",
+    "sections": [
+      {
+        "heading": "Property information",
+        "text": "Prices, availability, area descriptions and dates can change. Ask for a current written summary and inspect the property and supporting documents before making a decision. Labelled demo properties and prices exist solely to demonstrate the website.",
+        "items": []
+      },
+      {
+        "heading": "Arranging a visit",
+        "text": "The agency will discuss access with the relevant parties. Submitting an enquiry or suggesting a time creates a request for follow-up. A separate confirmation is needed before an appointment. Never travel to a private address without arrangements.",
+        "items": []
+      },
+      {
+        "heading": "Material you send",
+        "text": "Share accurate details and photographs that you own or have permission to supply. Respect the privacy of occupants and keep private documents out of public descriptions. Discuss the scope of any publication with the agency.",
+        "items": []
+      },
+      {
+        "heading": "External content",
+        "text": "Original review links, maps and videos are provided for convenience. Their providers apply their own service terms. Calculator results are illustrative. Seek appropriate legal, technical and financial advice for the individual transaction.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Read the property disclaimer",
+        "href": "/disclaimer"
+      },
+      {
+        "label": "Privacy policy",
+        "href": "/privacy"
+      }
+    ],
+    "faqs": []
+  },
+  "disclaimer": {
+    "title": "Property disclaimer",
+    "intro": "A useful shortlist is a starting point for a viewing and independent checks. Read each listing together with its area basis, status and date checked.",
+    "sections": [
+      {
+        "heading": "Demo properties and illustrations",
+        "text": "A record marked “Demo listing” is fictional. Its title, area, price and timing demonstrate the comparison tools. An image marked “Illustrative image” shows a representative view. Use an approved photograph or an inspection of the actual property to judge an offer.",
+        "items": []
+      },
+      {
+        "heading": "Live listing checks",
+        "text": "Ask the owner or authorised representative for the current written price, inclusions, availability and measurements. Review the specific title, documents, permissions and project records with qualified independent professionals.",
+        "items": []
+      },
+      {
+        "heading": "Calculators and worksheets",
+        "text": "The EMI example uses your inputs and excludes lender charges. A cost worksheet contains only the amounts entered. A blank charge has not been confirmed. Obtain a written quotation from the relevant party.",
+        "items": []
+      },
+      {
+        "heading": "Quoted reviews",
+        "text": "Individual reviews express their authors’ experiences. A displayed snapshot is dated and the overall rating and review count may change. Follow the link to the business profile for the current Google Maps display.",
+        "items": []
+      }
+    ],
+    "links": [
+      {
+        "label": "Open the cost planner",
+        "href": "/cost-planner"
+      },
+      {
+        "label": "Contact the office",
+        "href": "/contact"
+      }
+    ],
+    "faqs": []
+  }
+}
